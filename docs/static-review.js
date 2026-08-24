@@ -636,9 +636,9 @@ function applyLayout(pageEl) {
 
   const status = document.querySelector(`[data-status-for="${pageId}"]`);
   if (status) {
-    const rows = [
-      `<p><strong>Test viewport:</strong> ${preset.w} x ${preset.h} CSS px</p>`
-    ];
+    // Hide the internal test-viewport readout while retaining useful
+    // screenshot mismatch warnings.
+    const rows = [];
     if (screenshotLine) {
       const isMismatch = /Match: no/.test(screenshotLine);
       rows.push(`<p><strong>Screenshot check:</strong> ${escapeHtml(screenshotLine)}</p>`);

@@ -265,9 +265,9 @@
     const verifyText = scalers.length ? verifyIframe(scalers[0], preset) : '';
     status.innerHTML = '';
 
-    const lines = [
-      ['Test viewport', `${preset.w} x ${preset.h} CSS px`]
-    ];
+    // Keep the status container available for future diagnostics, but hide the
+    // internal test-viewport readout from reviewers for now.
+    const lines = [];
 
     lines.forEach(([key, value]) => {
       const row = document.createElement('p');
