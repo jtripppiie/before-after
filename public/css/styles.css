@@ -2953,9 +2953,12 @@ button:disabled {
 
 /* Demo-style compare slider handle + divider */
 .review-body .handle {
-  background: var(--blue);
+  width: 88px;
+  border-radius: 999px;
+  background: rgba(64, 124, 167, .84);
   border: 3px solid #fff;
   box-shadow: 0 2px 10px rgba(16, 35, 51, .4);
+  backdrop-filter: blur(2px);
 }
 
 /* Keep the slider handle locked to the horizontal centerline: the generic
@@ -2972,17 +2975,20 @@ button:disabled {
 }
 
 .review-body .handle::before {
-  content: "\2194";
+  content: "\2194  Drag";
   display: grid;
   place-items: center;
   width: 100%;
   height: 100%;
   color: #fff;
-  font-size: 20px;
+  font-size: 15px;
+  font-weight: 800;
   line-height: 1;
 }
 
 .review-body .divider {
+  width: 6px;
+  transform: translateX(-50%);
   background: #fff;
   box-shadow: 0 0 0 1px rgba(16, 35, 51, .3);
 }
