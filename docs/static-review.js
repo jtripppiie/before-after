@@ -346,8 +346,8 @@ function renderPage(page, index) {
             </div>
             ${page.liveScreenshotPath ? `<img class="preview-screenshot" src="${escapeHtml(page.liveScreenshotPath)}" alt="Live screenshot">` : page.liveUrl ? `<iframe src="${escapeHtml(page.liveUrl)}" title="Live preview"></iframe>` : '<p>No Live URL</p>'}
           </article>
-          <span class="compare-label compare-label--dev">Dev</span>
-          <span class="compare-label compare-label--live">Live</span>
+          <span class="compare-label compare-label--dev">Option 1</span>
+          <span class="compare-label compare-label--live">Option 2</span>
           <div class="compare-divider" aria-hidden="true"></div>
           <button class="compare-handle" type="button" aria-label="Drag comparison handle"></button>
           <div class="annotation-dots" data-annotation-dots>
