@@ -3231,3 +3231,19 @@ button:disabled {
 .admin-highlight {
   display: none !important;
 }
+
+/* Keep every neutral surface on the notes page on one consistent canvas. */
+.notes-body,
+.notes-body .notes-page,
+.notes-body .notes-header,
+.notes-body .notes-filter,
+.notes-body .notes-empty,
+.notes-body .notes-group,
+.notes-body .note-card,
+.notes-body .note-editor,
+.notes-body .note-editor[open],
+.notes-body input,
+.notes-body textarea,
+.notes-body select {
+  background: #f3f6f9;
+}
