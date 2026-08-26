@@ -67,7 +67,6 @@
           <% const pageNotes = responses.filter(r => r.pageId === page.pageId); %>
           <% if (pageNotes.length) { %>
             <section class="notes-group">
-              <h2><%= page.title || 'Untitled page' %></h2>
               <ol class="notes-cards">
                 <% pageNotes.forEach(note => { %>
                   <li class="note-card">
